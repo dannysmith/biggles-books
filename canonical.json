@@ -1,0 +1,590 @@
+[
+  {
+    "id": 1,
+    "title": "The Boy Biggles",
+    "period": "Pre WW1",
+    "pub_date": 1968
+  },
+  {
+    "id": 2,
+    "title": "Biggles Goes to School",
+    "period": "Pre WW1",
+    "pub_date": 1951
+  },
+  {
+    "id": 3,
+    "title": "Biggles Learns to Fly",
+    "period": "WW1",
+    "pub_date": 1935
+  },
+  {
+    "id": 4,
+    "title": "Biggles in France",
+    "period": "WW1",
+    "pub_date": 1935
+  },
+  {
+    "id": 5,
+    "title": "Biggles of 266",
+    "period": "WW1",
+    "pub_date": 1956
+  },
+  {
+    "id": 6,
+    "title": "Biggles of the Camel Squadron",
+    "period": "WW1",
+    "pub_date": 1934
+  },
+  {
+    "id": 7,
+    "title": "Biggles Flies East",
+    "period": "WW1",
+    "pub_date": 1935
+  },
+  {
+    "id": 8,
+    "title": "The Rescue Flight",
+    "period": "WW1",
+    "pub_date": 1939
+  },
+  {
+    "id": 9,
+    "title": "The Camels Are Coming",
+    "period": "WW1",
+    "pub_date": 1932
+  },
+  {
+    "id": 10,
+    "title": "Biggles Air Ace The Uncollected Stories",
+    "period": "WW1",
+    "pub_date": 1999
+  },
+  {
+    "id": 11,
+    "title": "Biggles Pioneer Air Fighter",
+    "period": "WW1",
+    "pub_date": 1954
+  },
+  {
+    "id": 12,
+    "title": "The Cruise of the Condor",
+    "period": "Interwar",
+    "pub_date": 1933
+  },
+  {
+    "id": 13,
+    "title": "Biggles Flies Again",
+    "period": "Interwar",
+    "pub_date": 1934
+  },
+  {
+    "id": 14,
+    "title": "The Black Peril",
+    "period": "Interwar",
+    "pub_date": 1935
+  },
+  {
+    "id": 15,
+    "title": "Biggles Hits the Trail",
+    "period": "Interwar",
+    "pub_date": 1935
+  },
+  {
+    "id": 16,
+    "title": "Biggles & Co",
+    "period": "Interwar",
+    "pub_date": 1936
+  },
+  {
+    "id": 17,
+    "title": "Biggles in Africa",
+    "period": "Interwar",
+    "pub_date": 1936
+  },
+  {
+    "id": 18,
+    "title": "Biggles – Air Commodore",
+    "period": "Interwar",
+    "pub_date": 1937
+  },
+  {
+    "id": 19,
+    "title": "Biggles Flies West",
+    "period": "Interwar",
+    "pub_date": 1937
+  },
+  {
+    "id": 20,
+    "title": "Biggles Flies South",
+    "period": "Interwar",
+    "pub_date": 1938
+  },
+  {
+    "id": 21,
+    "title": "Biggles Goes to War",
+    "period": "Interwar",
+    "pub_date": 1938
+  },
+  {
+    "id": 22,
+    "title": "Biggles in the South Seas",
+    "period": "Interwar",
+    "pub_date": 1940
+  },
+  {
+    "id": 23,
+    "title": "Biggles in the Jungle",
+    "period": "Interwar",
+    "pub_date": 1942
+  },
+  {
+    "id": 24,
+    "title": "Biggles in Spain",
+    "period": "Interwar",
+    "pub_date": 1939
+  },
+  {
+    "id": 25,
+    "title": "Biggles Flies North",
+    "period": "Interwar",
+    "pub_date": 1939
+  },
+  {
+    "id": 26,
+    "title": "Biggles – Secret Agent",
+    "period": "Interwar",
+    "pub_date": 1940
+  },
+  {
+    "id": 27,
+    "title": "Biggles in the Baltic",
+    "period": "WW2",
+    "pub_date": 1940
+  },
+  {
+    "id": 28,
+    "title": "Biggles Sees It Through",
+    "period": "WW2",
+    "pub_date": 1941
+  },
+  {
+    "id": 29,
+    "title": "Biggles Defies the Swastika",
+    "period": "WW2",
+    "pub_date": 1941
+  },
+  {
+    "id": 30,
+    "title": "Spitfire Parade",
+    "period": "WW2",
+    "pub_date": 1941
+  },
+  {
+    "id": 31,
+    "title": "Biggles Sweeps the Desert",
+    "period": "WW2",
+    "pub_date": 1942
+  },
+  {
+    "id": 32,
+    "title": "Biggles Fails to Return",
+    "period": "WW2",
+    "pub_date": 1943
+  },
+  {
+    "id": 33,
+    "title": "Biggles in Borneo",
+    "period": "WW2",
+    "pub_date": 1943
+  },
+  {
+    "id": 34,
+    "title": "Biggles in the Orient",
+    "period": "WW2",
+    "pub_date": 1945
+  },
+  {
+    "id": 35,
+    "title": "Biggles Delivers the Goods",
+    "period": "WW2",
+    "pub_date": 1946
+  },
+  {
+    "id": 36,
+    "title": "Biggles – Charter Pilot",
+    "period": "Post WW2",
+    "pub_date": 1943
+  },
+  {
+    "id": 38,
+    "title": "Sergeant Bigglesworth CID",
+    "period": "Post WW2",
+    "pub_date": 1947
+  },
+  {
+    "id": 39,
+    "title": "Biggles' Second Case",
+    "period": "Post WW2",
+    "pub_date": 1948
+  },
+  {
+    "id": 40,
+    "title": "Biggles Hunts Big Game",
+    "period": "Post WW2",
+    "pub_date": 1948
+  },
+  {
+    "id": 41,
+    "title": "Biggles Takes a Holiday",
+    "period": "Post WW2",
+    "pub_date": 1948
+  },
+  {
+    "id": 42,
+    "title": "Biggles Breaks the Silence",
+    "period": "Post WW2",
+    "pub_date": 1949
+  },
+  {
+    "id": 43,
+    "title": "Biggles Gets His Men",
+    "period": "Post WW2",
+    "pub_date": 1950
+  },
+  {
+    "id": 44,
+    "title": "Another Job for Biggles",
+    "period": "Post WW2",
+    "pub_date": 1951
+  },
+  {
+    "id": 45,
+    "title": "Biggles Works It Out",
+    "period": "Post WW2",
+    "pub_date": 1952
+  },
+  {
+    "id": 46,
+    "title": "Biggles Takes the Case",
+    "period": "Post WW2",
+    "pub_date": 1952
+  },
+  {
+    "id": 47,
+    "title": "Biggles Follows On",
+    "period": "Post WW2",
+    "pub_date": 1952
+  },
+  {
+    "id": 48,
+    "title": "Biggles – Air Detective",
+    "period": "Post WW2",
+    "pub_date": 1952
+  },
+  {
+    "id": 49,
+    "title": "Biggles and the Black Raider",
+    "period": "Post WW2",
+    "pub_date": 1953
+  },
+  {
+    "id": 50,
+    "title": "Biggles in the Blue",
+    "period": "Post WW2",
+    "pub_date": 1953
+  },
+  {
+    "id": 51,
+    "title": "Biggles in the Gobi",
+    "period": "Post WW2",
+    "pub_date": 1953
+  },
+  {
+    "id": 52,
+    "title": "Biggles of the Special Air Police",
+    "period": "Post WW2",
+    "pub_date": 1953
+  },
+  {
+    "id": 53,
+    "title": "Biggles Cuts It Fine",
+    "period": "Post WW2",
+    "pub_date": 1954
+  },
+  {
+    "id": 54,
+    "title": "Biggles and the Pirate Treasure",
+    "period": "Post WW2",
+    "pub_date": 1954
+  },
+  {
+    "id": 55,
+    "title": "Biggles Foreign Legionnaire",
+    "period": "Post WW2",
+    "pub_date": 1954
+  },
+  {
+    "id": 56,
+    "title": "Biggles in Australia",
+    "period": "Post WW2",
+    "pub_date": 1955
+  },
+  {
+    "id": 57,
+    "title": "Biggles' Chinese Puzzle",
+    "period": "Post WW2",
+    "pub_date": 1955
+  },
+  {
+    "id": 58,
+    "title": "No Rest for Biggles",
+    "period": "Post WW2",
+    "pub_date": 1956
+  },
+  {
+    "id": 59,
+    "title": "Biggles Takes Charge",
+    "period": "Post WW2",
+    "pub_date": 1956
+  },
+  {
+    "id": 60,
+    "title": "Biggles Makes Ends Meet",
+    "period": "Post WW2",
+    "pub_date": 1957
+  },
+  {
+    "id": 61,
+    "title": "Biggles of the Interpol",
+    "period": "Post WW2",
+    "pub_date": 1957
+  },
+  {
+    "id": 62,
+    "title": "Biggles on the Home Front",
+    "period": "Post WW2",
+    "pub_date": 1957
+  },
+  {
+    "id": 63,
+    "title": "Biggles Presses On",
+    "period": "Post WW2",
+    "pub_date": 1958
+  },
+  {
+    "id": 64,
+    "title": "Biggles on Mystery Island",
+    "period": "Post WW2",
+    "pub_date": 1958
+  },
+  {
+    "id": 65,
+    "title": "Biggles Buries a Hatchet",
+    "period": "Post WW2",
+    "pub_date": 1958
+  },
+  {
+    "id": 66,
+    "title": "Biggles in Mexico",
+    "period": "Post WW2",
+    "pub_date": 1959
+  },
+  {
+    "id": 67,
+    "title": "Biggles' Combined Operation",
+    "period": "Post WW2",
+    "pub_date": 1959
+  },
+  {
+    "id": 68,
+    "title": "Biggles at the World's End",
+    "period": "Post WW2",
+    "pub_date": 1959
+  },
+  {
+    "id": 69,
+    "title": "Biggles and the Leopards of Zinn",
+    "period": "Post WW2",
+    "pub_date": 1960
+  },
+  {
+    "id": 70,
+    "title": "Biggles Goes Home",
+    "period": "Post WW2",
+    "pub_date": 1960
+  },
+  {
+    "id": 71,
+    "title": "Biggles and the Poor Rich Boy",
+    "period": "Post WW2",
+    "pub_date": 1961
+  },
+  {
+    "id": 72,
+    "title": "Biggles Forms a Syndicate",
+    "period": "Post WW2",
+    "pub_date": 1961
+  },
+  {
+    "id": 73,
+    "title": "Biggles and the Missing Millionaire",
+    "period": "Post WW2",
+    "pub_date": 1961
+  },
+  {
+    "id": 74,
+    "title": "Biggles Goes Alone",
+    "period": "Post WW2",
+    "pub_date": 1962
+  },
+  {
+    "id": 75,
+    "title": "Orchids for Biggles",
+    "period": "Post WW2",
+    "pub_date": 1962
+  },
+  {
+    "id": 76,
+    "title": "Biggles Sets a Trap",
+    "period": "Post WW2",
+    "pub_date": 1962
+  },
+  {
+    "id": 77,
+    "title": "Biggles Takes It Rough",
+    "period": "Post WW2",
+    "pub_date": 1963
+  },
+  {
+    "id": 78,
+    "title": "Biggles Takes a Hand",
+    "period": "Post WW2",
+    "pub_date": 1963
+  },
+  {
+    "id": 79,
+    "title": "Biggles' Special Case",
+    "period": "Post WW2",
+    "pub_date": 1963
+  },
+  {
+    "id": 80,
+    "title": "Biggles and the Plane That Disappeared",
+    "period": "Post WW2",
+    "pub_date": 1963
+  },
+  {
+    "id": 81,
+    "title": "Biggles Flies to Work",
+    "period": "Post WW2",
+    "pub_date": 1963
+  },
+  {
+    "id": 82,
+    "title": "Biggles and the Lost Sovereigns",
+    "period": "Post WW2",
+    "pub_date": 1964
+  },
+  {
+    "id": 83,
+    "title": "Biggles and the Black Mask",
+    "period": "Post WW2",
+    "pub_date": 1964
+  },
+  {
+    "id": 84,
+    "title": "Biggles Investigates",
+    "period": "Post WW2",
+    "pub_date": 1964
+  },
+  {
+    "id": 85,
+    "title": "Biggles and the Plot That Failed",
+    "period": "Post WW2",
+    "pub_date": 1965
+  },
+  {
+    "id": 86,
+    "title": "Biggles Looks Back",
+    "period": "Post WW2",
+    "pub_date": 1965
+  },
+  {
+    "id": 87,
+    "title": "Biggles and the Blue Moon",
+    "period": "Post WW2",
+    "pub_date": 1965
+  },
+  {
+    "id": 88,
+    "title": "Biggles Scores a Bull",
+    "period": "Post WW2",
+    "pub_date": 1965
+  },
+  {
+    "id": 89,
+    "title": "Biggles in the Terai",
+    "period": "Post WW2",
+    "pub_date": 1966
+  },
+  {
+    "id": 90,
+    "title": "Biggles and the Gun Runners",
+    "period": "Post WW2",
+    "pub_date": 1966
+  },
+  {
+    "id": 91,
+    "title": "Biggles Sorts It Out",
+    "period": "Post WW2",
+    "pub_date": 1967
+  },
+  {
+    "id": 92,
+    "title": "Biggles and the Dark Intruder",
+    "period": "Post WW2",
+    "pub_date": 1967
+  },
+  {
+    "id": 93,
+    "title": "Biggles and the Penitent Thief",
+    "period": "Post WW2",
+    "pub_date": 1967
+  },
+  {
+    "id": 94,
+    "title": "Biggles and the Deep Blue Sea",
+    "period": "Post WW2",
+    "pub_date": 1967
+  },
+  {
+    "id": 95,
+    "title": "Biggles in the Underworld",
+    "period": "Post WW2",
+    "pub_date": 1968
+  },
+  {
+    "id": 96,
+    "title": "Biggles and the Little Green God",
+    "period": "Post WW2",
+    "pub_date": 1969
+  },
+  {
+    "id": 97,
+    "title": "Biggles and the Noble Lord",
+    "period": "Post WW2",
+    "pub_date": 1969
+  },
+  {
+    "id": 98,
+    "title": "Biggles Sees Too Much",
+    "period": "Post WW2",
+    "pub_date": 1970
+  },
+  {
+    "id": 99,
+    "title": "Biggles Does Some Homework",
+    "period": "Post WW2",
+    "pub_date": 1997
+  }
+]

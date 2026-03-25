@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Danny's Biggles Collection</title>
+<style>
+  :root {
+    --bg: #faf9f6;
+    --card: #fff;
+    --border: #e2e0dc;
+    --text: #2c2c2c;
+    --muted: #7a7672;
+    --accent: #8b6914;
+    --accent-light: #f5f0e0;
+    --owned: #2d7a3a;
+    --owned-bg: #e8f5ea;
+    --kindle: #5b6abf;
+    --kindle-bg: #eceefb;
+    --wanted: #b8860b;
+    --wanted-bg: #fdf6e3;
+    --missing: #9a4040;
+    --missing-bg: #fbeaea;
+    --upgrade: #7a5c1f;
+    --upgrade-bg: #faf3df;
+    --order-bg: #f0eefd;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding: 2rem 1rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  header { margin-bottom: 2rem; }
+  header h1 { font-size: 1.6rem; font-weight: 700; margin-bottom: 0.25rem; }
+  header p { color: var(--muted); font-size: 0.9rem; }
+
+  .stats {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin: 1rem 0 1.5rem;
+  }
+  .stat {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+  }
+  .stat strong { display: block; font-size: 1.3rem; line-height: 1.2; }
+
+  .tabs {
+    display: flex;
+    gap: 0.25rem;
+    border-bottom: 2px solid var(--border);
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+  }
+  .tab {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+    cursor: pointer;
+    border: none;
+    background: none;
+    color: var(--muted);
+    font-weight: 500;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    transition: color 0.15s;
+  }
+  .tab:hover { color: var(--text); }
+  .tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+  .tab .count {
+    font-size: 0.75rem;
+    background: var(--border);
+    border-radius: 10px;
+    padding: 0.1rem 0.45rem;
+    margin-left: 0.3rem;
+  }
+  .tab.active .count { background: var(--accent-light); color: var(--accent); }
+
+  .search-bar {
+    margin-bottom: 1rem;
+  }
+  .search-bar input {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.9rem;
+    background: var(--card);
+  }
+  .search-bar input:focus { outline: 2px solid var(--accent); border-color: transparent; }
+
+  table { width: 100%; border-collapse: collapse; }
+  thead th {
+    text-align: left;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--muted);
+    padding: 0.4rem 0.5rem;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+  }
+  thead th:hover { color: var(--text); }
+  thead th .arrow { font-size: 0.65rem; margin-left: 0.2rem; }
+
+  tbody tr { transition: background 0.1s; }
+  tbody tr:hover { background: var(--accent-light); }
+  tbody td {
+    padding: 0.5rem;
+    font-size: 0.85rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+
+  .chron { color: var(--muted); font-size: 0.8rem; min-width: 2rem; text-align: center; }
+  .title-cell { font-weight: 500; }
+  .period { font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
+  .pub { font-size: 0.8rem; color: var(--muted); text-align: center; }
+
+  .badge {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.15rem 0.5rem;
+    border-radius: 10px;
+    white-space: nowrap;
+  }
+  .badge-owned { background: var(--owned-bg); color: var(--owned); }
+  .badge-kindle { background: var(--kindle-bg); color: var(--kindle); }
+  .badge-wanted { background: var(--wanted-bg); color: var(--wanted); }
+  .badge-missing { background: var(--missing-bg); color: var(--missing); }
+  .badge-upgrade { background: var(--upgrade-bg); color: var(--upgrade); }
+  .badge-order { background: var(--order-bg); color: var(--kindle); }
+  .badge-first { background: #f0f7f1; color: var(--owned); border: 1px solid #c8e6c9; }
+
+  .badges { display: flex; gap: 0.3rem; flex-wrap: wrap; }
+
+  .copies {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-top: 0.2rem;
+  }
+
+  .upgrade-note {
+    font-size: 0.78rem;
+    color: var(--upgrade);
+    font-style: italic;
+    margin-top: 0.2rem;
+  }
+
+  .empty-state {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+
+  @media (max-width: 600px) {
+    body { padding: 1rem 0.5rem; }
+    .stats { gap: 0.3rem; }
+    .stat { padding: 0.4rem 0.7rem; font-size: 0.8rem; }
+    .stat strong { font-size: 1.1rem; }
+    .hide-mobile { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Danny's Biggles Collection</h1>
+  <p>Tracking my collection of W.E. Johns' Biggles books. If you have any of the books I'm looking for, <a href="mailto:danny@danny.is">get in touch</a>.</p>
+</header>
+
+<div class="stats" id="stats"></div>
+<div class="tabs" id="tabs"></div>
+<div class="search-bar"><input type="text" id="search" placeholder="Search by title..."></div>
+<table>
+  <thead id="thead"></thead>
+  <tbody id="tbody"></tbody>
+</table>
+<div class="empty-state" id="empty" style="display:none">No books match your search.</div>
+
+<footer>
+  Data maintained by hand. Last updated <span id="updated"></span>. 98 Biggles books published 1932&ndash;1999.
+</footer>
+
+<script>
+const TABS = [
+  { id: 'looking', label: 'Looking For' },
+  { id: 'upgrade', label: 'Want Upgrade' },
+  { id: 'collection', label: 'Full Collection' },
+  { id: 'first-editions', label: 'First Editions' },
+];
+
+let canonical = [];
+let collectionMap = {};
+let currentTab = 'looking';
+let searchQuery = '';
+let sortKey = 'chronology';
+let sortDir = 1;
+
+async function init() {
+  const [canonRes, collRes] = await Promise.all([
+    fetch('canonical.json').then(r => r.json()),
+    fetch('collection.json').then(r => r.json()),
+  ]);
+  canonical = canonRes;
+  collRes.forEach(c => collectionMap[c.book_id] = c);
+
+  // Last commit date fallback
+  document.getElementById('updated').textContent = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+
+  renderStats();
+  renderTabs();
+  renderTable();
+
+  document.getElementById('search').addEventListener('input', e => {
+    searchQuery = e.target.value.toLowerCase();
+    renderTable();
+  });
+}
+
+function getStatus(book) {
+  const c = collectionMap[book.id];
+  if (!c) return 'missing';
+  if (c.owned) return 'owned';
+  if (c.on_order) return 'on_order';
+  if (c.on_kindle) return 'kindle';
+  if (c.wanted) return 'wanted';
+  return 'missing';
+}
+
+function renderStats() {
+  const owned = canonical.filter(b => collectionMap[b.id]?.owned).length;
+  const kindle = canonical.filter(b => collectionMap[b.id]?.on_kindle).length;
+  const firstEds = canonical.filter(b => collectionMap[b.id]?.copies?.some(c => c.first_edition)).length;
+  const read = canonical.filter(b => collectionMap[b.id]?.read).length;
+  const missing = canonical.filter(b => {
+    const c = collectionMap[b.id];
+    return !c || (!c.owned && !c.on_kindle && !c.on_order);
+  }).length;
+
+  document.getElementById('stats').innerHTML = `
+    <div class="stat"><strong>${owned}/98</strong>Owned</div>
+    <div class="stat"><strong>${kindle}</strong>On Kindle</div>
+    <div class="stat"><strong>${firstEds}</strong>First Editions</div>
+    <div class="stat"><strong>${read}</strong>Read</div>
+    <div class="stat"><strong>${missing}</strong>Still Looking</div>
+  `;
+}
+
+function getFilteredBooks() {
+  let books = canonical;
+
+  if (currentTab === 'looking') {
+    books = books.filter(b => {
+      const c = collectionMap[b.id];
+      return !c || (!c.owned && !c.on_kindle && !c.on_order);
+    });
+  } else if (currentTab === 'upgrade') {
+    books = books.filter(b => collectionMap[b.id]?.want_upgrade);
+  } else if (currentTab === 'first-editions') {
+    books = books.filter(b => collectionMap[b.id]?.copies?.some(c => c.first_edition));
+  }
+
+  if (searchQuery) {
+    books = books.filter(b => b.title.toLowerCase().includes(searchQuery));
+  }
+
+  books.sort((a, b) => {
+    let va, vb;
+    if (sortKey === 'chronology') { va = a.id; vb = b.id; }
+    else if (sortKey === 'title') { va = a.title; vb = b.title; }
+    else if (sortKey === 'period') { va = a.period; vb = b.period; }
+    else if (sortKey === 'pub_date') { va = a.pub_date; vb = b.pub_date; }
+    else if (sortKey === 'status') { va = getStatus(a); vb = getStatus(b); }
+
+    if (currentTab === 'looking') {
+      // Sort wanted to top
+      const aw = collectionMap[a.id]?.wanted ? 0 : 1;
+      const bw = collectionMap[b.id]?.wanted ? 0 : 1;
+      if (aw !== bw) return aw - bw;
+    }
+
+    if (va < vb) return -1 * sortDir;
+    if (va > vb) return 1 * sortDir;
+    return 0;
+  });
+
+  return books;
+}
+
+function renderTabs() {
+  const counts = {
+    looking: canonical.filter(b => {
+      const c = collectionMap[b.id];
+      return !c || (!c.owned && !c.on_kindle && !c.on_order);
+    }).length,
+    upgrade: canonical.filter(b => collectionMap[b.id]?.want_upgrade).length,
+    collection: canonical.length,
+    'first-editions': canonical.filter(b => collectionMap[b.id]?.copies?.some(c => c.first_edition)).length,
+  };
+
+  document.getElementById('tabs').innerHTML = TABS.map(t =>
+    `<button class="tab ${currentTab === t.id ? 'active' : ''}" data-tab="${t.id}">
+      ${t.label}<span class="count">${counts[t.id]}</span>
+    </button>`
+  ).join('');
+
+  document.querySelectorAll('.tab').forEach(btn => {
+    btn.addEventListener('click', () => {
+      currentTab = btn.dataset.tab;
+      sortKey = 'chronology';
+      sortDir = 1;
+      renderTabs();
+      renderTable();
+    });
+  });
+}
+
+function renderTable() {
+  const books = getFilteredBooks();
+  const showStatus = currentTab === 'collection';
+  const showCopies = currentTab === 'collection' || currentTab === 'first-editions';
+
+  const cols = [
+    { key: 'chronology', label: '#', cls: 'chron' },
+    { key: 'title', label: 'Title', cls: 'title-cell' },
+    { key: 'status', label: 'Status', cls: '' },
+    { key: 'period', label: 'Period', cls: 'period hide-mobile' },
+    { key: 'pub_date', label: 'Published', cls: 'pub hide-mobile' },
+  ];
+
+  document.getElementById('thead').innerHTML = '<tr>' + cols.map(c => {
+    const arrow = sortKey === c.key ? (sortDir === 1 ? ' &#9650;' : ' &#9660;') : '';
+    return `<th class="${c.cls}" data-sort="${c.key}">${c.label}<span class="arrow">${arrow}</span></th>`;
+  }).join('') + '</tr>';
+
+  document.querySelectorAll('thead th').forEach(th => {
+    th.addEventListener('click', () => {
+      const key = th.dataset.sort;
+      if (sortKey === key) sortDir *= -1;
+      else { sortKey = key; sortDir = 1; }
+      renderTable();
+    });
+  });
+
+  if (books.length === 0) {
+    document.getElementById('tbody').innerHTML = '';
+    document.getElementById('empty').style.display = 'block';
+    return;
+  }
+  document.getElementById('empty').style.display = 'none';
+
+  document.getElementById('tbody').innerHTML = books.map(book => {
+    const c = collectionMap[book.id];
+    const status = getStatus(book);
+
+    let badges = '';
+    if (status === 'owned') badges += '<span class="badge badge-owned">Owned</span>';
+    if (status === 'kindle') badges += '<span class="badge badge-kindle">Kindle</span>';
+    if (status === 'on_order') badges += '<span class="badge badge-order">On Order</span>';
+    if (status === 'wanted') badges += '<span class="badge badge-wanted">Wanted</span>';
+    if (status === 'missing') badges += '<span class="badge badge-missing">Not Owned</span>';
+    if (c?.on_kindle && c?.owned) badges += '<span class="badge badge-kindle">Kindle</span>';
+    if (c?.copies?.some(cp => cp.first_edition)) badges += '<span class="badge badge-first">1st Ed</span>';
+    if (c?.want_upgrade) badges += '<span class="badge badge-upgrade">Want Upgrade</span>';
+
+    let extra = '';
+    if (showCopies && c?.copies?.length) {
+      const copyDescs = c.copies.map(cp => {
+        const parts = [];
+        if (cp.year) parts.push(cp.year);
+        if (cp.first_edition) parts.push('1st ed');
+        parts.push(cp.paperback ? 'PB' : 'HB');
+        if (cp.notes) parts.push(cp.notes);
+        return parts.join(', ');
+      });
+      extra += `<div class="copies">${copyDescs.join(' | ')}</div>`;
+    }
+    if (c?.want_upgrade && c?.upgrade_notes) {
+      extra += `<div class="upgrade-note">${c.upgrade_notes}</div>`;
+    }
+
+    return `<tr>
+      <td class="chron">${book.id}</td>
+      <td class="title-cell">${book.title}${extra}</td>
+      <td><div class="badges">${badges}</div></td>
+      <td class="period hide-mobile">${book.period}</td>
+      <td class="pub hide-mobile">${book.pub_date}</td>
+    </tr>`;
+  }).join('');
+}
+
+init();
+</script>
+</body>
+</html>

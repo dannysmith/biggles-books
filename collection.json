@@ -1,0 +1,1306 @@
+[
+  {
+    "book_id": 1,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1968,
+        "first_edition": true,
+        "paperback": false,
+        "notes": "Titled \"The Boy Biggles\""
+      },
+      {
+        "year": 1968,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Titled \"Biggles The Boy\" (alternate title)"
+      }
+    ]
+  },
+  {
+    "book_id": 2,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1951,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 3,
+    "owned": false,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null
+  },
+  {
+    "book_id": 4,
+    "owned": false,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null
+  },
+  {
+    "book_id": 5,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": null,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Unknown date"
+      }
+    ]
+  },
+  {
+    "book_id": 6,
+    "owned": true,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": null,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Unknown date. Same as \"Biggles of the Fighter Squadron\" on the Kindle (was renamed in 1992)"
+      }
+    ]
+  },
+  {
+    "book_id": 7,
+    "owned": true,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1942,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Second edition"
+      }
+    ]
+  },
+  {
+    "book_id": 8,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1965,
+        "first_edition": false,
+        "paperback": true,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 9,
+    "owned": false,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null
+  },
+  {
+    "book_id": 10,
+    "owned": false,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": true,
+    "want_upgrade": false,
+    "upgrade_notes": null
+  },
+  {
+    "book_id": 11,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": null,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "No date"
+      },
+      {
+        "year": null,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "No date"
+      }
+    ]
+  },
+  {
+    "book_id": 12,
+    "owned": true,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": null,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Unknown date"
+      },
+      {
+        "year": null,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Unknown date"
+      }
+    ]
+  },
+  {
+    "book_id": 13,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": null,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Unknown date"
+      }
+    ]
+  },
+  {
+    "book_id": 14,
+    "owned": true,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": null,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "No date"
+      },
+      {
+        "year": null,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "No date"
+      },
+      {
+        "year": null,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "No date"
+      }
+    ]
+  },
+  {
+    "book_id": 15,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1949,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Third impression"
+      }
+    ]
+  },
+  {
+    "book_id": 16,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1962,
+        "first_edition": false,
+        "paperback": true,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 17,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1952,
+        "first_edition": false,
+        "paperback": true,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 18,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1959,
+        "first_edition": false,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 19,
+    "owned": false,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null
+  },
+  {
+    "book_id": 20,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1950,
+        "first_edition": false,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 21,
+    "owned": false,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null
+  },
+  {
+    "book_id": 22,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1952,
+        "first_edition": false,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 23,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1949,
+        "first_edition": false,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 24,
+    "owned": true,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1963,
+        "first_edition": false,
+        "paperback": true,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 25,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1950,
+        "first_edition": false,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 26,
+    "owned": true,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1946,
+        "first_edition": false,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 27,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1951,
+        "first_edition": false,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 28,
+    "owned": true,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1960,
+        "first_edition": false,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 29,
+    "owned": true,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1965,
+        "first_edition": false,
+        "paperback": true,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 30,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1951,
+        "first_edition": false,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 31,
+    "owned": true,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1942,
+        "first_edition": true,
+        "paperback": false,
+        "notes": "Note dated Xmas 1942."
+      }
+    ]
+  },
+  {
+    "book_id": 32,
+    "owned": true,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1943,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 33,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1944,
+        "first_edition": false,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 34,
+    "owned": true,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1949,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Third impression"
+      }
+    ]
+  },
+  {
+    "book_id": 35,
+    "owned": true,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1949,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Third Edition"
+      },
+      {
+        "year": 1946,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 36,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1943,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 38,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1950,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "3rd Edition"
+      }
+    ]
+  },
+  {
+    "book_id": 39,
+    "owned": true,
+    "on_kindle": true,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1948,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 40,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1948,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 41,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1952,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Fifth impression"
+      },
+      {
+        "year": 1950,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Second impression"
+      }
+    ]
+  },
+  {
+    "book_id": 42,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1949,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 43,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1952,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Second Edition"
+      }
+    ]
+  },
+  {
+    "book_id": 44,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1951,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Second edition"
+      },
+      {
+        "year": 1951,
+        "first_edition": true,
+        "paperback": false,
+        "notes": "First edition"
+      }
+    ]
+  },
+  {
+    "book_id": 45,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1952,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Second impression"
+      },
+      {
+        "year": 1951,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 46,
+    "owned": false,
+    "on_kindle": true,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null
+  },
+  {
+    "book_id": 47,
+    "owned": false,
+    "on_kindle": false,
+    "on_order": true,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null
+  },
+  {
+    "book_id": 48,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1952,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 49,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1953,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 50,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1954,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Second edition"
+      },
+      {
+        "year": 1953,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 51,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1953,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 52,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": null,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Unknown date"
+      }
+    ]
+  },
+  {
+    "book_id": 53,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1954,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 54,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1954,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 55,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1955,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "Second impression"
+      }
+    ]
+  },
+  {
+    "book_id": 56,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1955,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 57,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1955,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 58,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1956,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      },
+      {
+        "year": 1956,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 59,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1956,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 60,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": null,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "No date"
+      },
+      {
+        "year": 1957,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 62,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1957,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 63,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1958,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 64,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1958,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 66,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1959,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 67,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1959,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 68,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1959,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 71,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1961,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 72,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1961,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 81,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1985,
+        "first_edition": false,
+        "paperback": false,
+        "notes": "1980's Series"
+      }
+    ]
+  },
+  {
+    "book_id": 84,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1964,
+        "first_edition": true,
+        "paperback": false,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 85,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1970,
+        "first_edition": false,
+        "paperback": true,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "book_id": 89,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": true,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1975,
+        "first_edition": false,
+        "paperback": true,
+        "notes": "Fourth impression"
+      }
+    ]
+  },
+  {
+    "book_id": 91,
+    "owned": true,
+    "on_kindle": false,
+    "on_order": false,
+    "read": false,
+    "wanted": false,
+    "want_upgrade": false,
+    "upgrade_notes": null,
+    "copies": [
+      {
+        "year": 1979,
+        "first_edition": false,
+        "paperback": true,
+        "notes": null
+      }
+    ]
+  }
+]

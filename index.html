@@ -178,10 +178,20 @@
 
   @media (max-width: 600px) {
     body { padding: 1rem 0.5rem; }
-    .stats { gap: 0.3rem; }
-    .stat { padding: 0.4rem 0.7rem; font-size: 0.8rem; }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.3rem;
+    }
+    .stat { padding: 0.4rem 0.7rem; font-size: 0.8rem; text-align: center; }
     .stat strong { font-size: 1.1rem; }
+    .tabs { gap: 0; }
+    .tab { padding: 0.5rem 0.6rem; font-size: 0.8rem; }
+    .search-bar input { padding: 0.6rem 0.75rem; font-size: 1rem; }
     .hide-mobile { display: none; }
+    .chron { display: none; }
+    thead th.chron { display: none; }
+    .badge { font-size: 0.65rem; padding: 0.1rem 0.4rem; }
   }
 </style>
 </head>
@@ -189,7 +199,7 @@
 
 <header>
   <h1>Danny's Biggles Collection</h1>
-  <p>Tracking my collection of W.E. Johns' Biggles books. If you have any of the books I'm looking for, <a href="mailto:danny@danny.is">get in touch</a>.</p>
+  <p>Tracking my collection of W.E. Johns' Biggles books. If you have any of the books I'm looking for, <a href="mailto:hi@danny.is">get in touch</a>.</p>
 </header>
 
 <div class="stats" id="stats"></div>
@@ -258,7 +268,7 @@ function renderStats() {
   const read = canonical.filter(b => collectionMap[b.id]?.read).length;
   const missing = canonical.filter(b => {
     const c = collectionMap[b.id];
-    return !c || (!c.owned && !c.on_kindle && !c.on_order);
+    return !c || (!c.owned && !c.on_order);
   }).length;
 
   document.getElementById('stats').innerHTML = `
@@ -276,7 +286,7 @@ function getFilteredBooks() {
   if (currentTab === 'looking') {
     books = books.filter(b => {
       const c = collectionMap[b.id];
-      return !c || (!c.owned && !c.on_kindle && !c.on_order);
+      return !c || (!c.owned && !c.on_order);
     });
   } else if (currentTab === 'upgrade') {
     books = books.filter(b => collectionMap[b.id]?.want_upgrade);
@@ -315,7 +325,7 @@ function renderTabs() {
   const counts = {
     looking: canonical.filter(b => {
       const c = collectionMap[b.id];
-      return !c || (!c.owned && !c.on_kindle && !c.on_order);
+      return !c || (!c.owned && !c.on_order);
     }).length,
     upgrade: canonical.filter(b => collectionMap[b.id]?.want_upgrade).length,
     collection: canonical.length,
